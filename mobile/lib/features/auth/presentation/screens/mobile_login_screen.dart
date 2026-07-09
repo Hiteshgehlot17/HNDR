@@ -1,5 +1,7 @@
 import 'package:flutter/material.dart';
 
+import '../../../../core/router/app_routes.dart';
+
 class MobileLoginScreen extends StatelessWidget {
   const MobileLoginScreen({super.key});
 
@@ -8,14 +10,14 @@ class MobileLoginScreen extends StatelessWidget {
     return Scaffold(
       appBar: AppBar(
         title: const Text("Mobile Login"),
+        centerTitle: true,
       ),
-      body: const Center(
-        child: Text(
-          "Mobile Login Screen",
-          style: TextStyle(
-            fontSize: 24,
-            fontWeight: FontWeight.bold,
-          ),
+      body: Center(
+        child: ElevatedButton(
+          onPressed: () {
+            Navigator.pushNamed(context, AppRoutes.home);
+          },
+          child: const Text("Go to Home"),
         ),
       ),
     );
